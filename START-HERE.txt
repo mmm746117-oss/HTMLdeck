@@ -1,0 +1,7 @@
+HTML Deck 2.0.3 — official SDK source build
+No IPA is included. This package needs the GitHub macOS runner or Xcode on a Mac.
+1. Create a new GitHub repository and put all extracted files at its root, including the hidden .github folder.
+2. Open Actions > Build iPad IPA > Run workflow (or the push to main triggers it).
+3. After a successful run, download HTMLDeck-2.0.3-IPA from Artifacts, extract the ZIP, and sideload the IPA.
+4. Test launching in LiveContainer. If it crashes, capture the newest .ips in iPad Settings > Privacy & Security > Analytics & Improvements > Analytics Data. If generated, also send HTMLDeck-launch.log in the app's Documents folder.
+The native server and existing features are retained. The official SDK build and LiveContainer launch have not been executed in the Linux environment.

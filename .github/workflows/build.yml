@@ -1,0 +1,19 @@
+name: Build iPad IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify with official Apple SDK
+        run: bash build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HTMLDeck-2.0.3-IPA
+          path: build/HTMLDeck-2.0.3.ipa
+          if-no-files-found: error
