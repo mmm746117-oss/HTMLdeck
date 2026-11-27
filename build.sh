@@ -15,6 +15,6 @@ plutil -lint "$APP/Info.plist"
 xcrun vtool -show-build "$APP/HTMLDeck"
 codesign --force --sign - "$APP"
 codesign --verify --strict --verbose=2 "$APP"
-(cd build && zip -qr HTMLDeck-2.0.3.ipa Payload)
-unzip -tq build/HTMLDeck-2.0.3.ipa
-echo 'build/HTMLDeck-2.0.3.ipa'
+(cd build && zip -qr HTMLDeck-2.0.4.ipa Payload)
+unzip -tq build/HTMLDeck-2.0.4.ipa
+echo 'build/HTMLDeck-2.0.4.ipa'

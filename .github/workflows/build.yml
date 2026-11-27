@@ -14,6 +14,6 @@ jobs:
         run: bash build.sh
       - uses: actions/upload-artifact@v4
         with:
-          name: HTMLDeck-2.0.3-IPA
-          path: build/HTMLDeck-2.0.3.ipa
+          name: HTMLDeck-2.0.4-IPA
+          path: build/HTMLDeck-2.0.4.ipa
           if-no-files-found: error
